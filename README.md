@@ -203,6 +203,8 @@ All components also forward native input/select props and `className`.
 
 ## Development
 
+Contributing requires Node.js 22.12+ (the published package itself still supports Node 18).
+
 ```bash
 npm install
 npm run build:data   # regenerate src/data/wilayas.ts from dz-wilaya-api
