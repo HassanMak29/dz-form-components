@@ -1,6 +1,6 @@
 {
   "name": "dz-form-components",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "description": "shadcn-style React + TypeScript form components for Algerian inputs: WilayaSelect, CommuneSelect, AlgerianPhoneInput, RCInput, NIFInput.",
   "keywords": [
     "algeria",
@@ -41,6 +41,7 @@
     "dist",
     "README.md",
     "README.ar.md",
+    "CHANGELOG.md",
     "LICENSE"
   ],
   "sideEffects": [

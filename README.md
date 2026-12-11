@@ -34,6 +34,10 @@ npm install dz-form-components
 npm install react react-dom
 ```
 
+> **Upgrading from 1.x:** v2 uses `tailwind-merge` v3, which requires **Tailwind
+> CSS v4** for accurate class merging. Tailwind CSS v3 users should stay on
+> `dz-form-components@1`. See [CHANGELOG.md](./CHANGELOG.md).
+
 ## Styling
 
 The components use shadcn-style design tokens (`--background`, `--input`,
