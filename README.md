@@ -20,6 +20,9 @@ validation rules baked in:
 - ✅ **58 wilayas + 1541 communes** bundled (trilingual + postal codes).
 - ✅ Built on **[Radix UI](https://www.radix-ui.com/)** primitives — accessible by default.
 - ✅ **Tailwind v4** styling, **shadcn**-compatible design tokens (inherits your theme).
+  Class merging uses **tailwind-merge v3**, which follows Tailwind CSS v4 class
+  semantics; on Tailwind CSS v3 the internal classes still render correctly, but
+  `className` overrides of v4-only utilities may not collapse as expected.
 - ✅ Full RTL support for Arabic.
 - ✅ ESM + CJS, TypeScript types, React 18 & 19.
 
